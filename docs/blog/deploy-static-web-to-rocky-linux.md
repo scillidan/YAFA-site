@@ -685,6 +685,10 @@ git commit -m "test add sub-domain"
 git push
 ```
 
+## 推荐阅读
+
+- [First Steps on a New Server](ttps://david.alvarezrosa.com/posts/first-steps-on-a-new-server)
+
 [^1]: [Apache web server multiple site setup](https://docs.rockylinux.org/guides/web/apache-sites-enabled/)  
 [^2]: [What ServerAlias for my Subdomain?](https://www.linode.com/community/questions/10436/what-serveralias-for-my-subdomain)
 [^3]: [How to install Apache on Rocky Linux 9](https://www.linuxteck.com/how-to-install-apache-on-rocky-linux/)  
