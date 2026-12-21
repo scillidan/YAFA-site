@@ -91,11 +91,11 @@ uv run tencent_trans_zh.py "Golden apple"
 
 ### [llm_trans.py](https://github.com/scillidan/scripts/blob/main/lib/llm_trans.py)
 
-> Local LLM translator via llama.cpp server
+> LLM translator via llama.cpp server or DeepSeek
 
-"由llama.cpp提供服务的本地LLM翻译器"
+"基于llama.cpp本地服务或DeepSeek的翻译脚本"
 
-我原来使用一个`ollama_trans.py`，正好它现在不能用了。我从[Ollama](https://ollama.com/)迁移到了[llama.cpp](https://llama-cpp.com/)]，并使用[llama-swap](https://github.com/mostlygeek/llama-swap)来运行服务。使用前请阅读脚本内的注释。
+我以前使用一个`ollama_trans.py`，正好它不能用了。我从[Ollama](https://ollama.com/)迁移到了[llama.cpp](https://llama-cpp.com/)]，并使用[llama-swap](https://github.com/mostlygeek/llama-swap)来运行服务。使用前请阅读脚本内的注释。
 
 ```sh
 # 根据你安装了的CUDA版本选择
@@ -264,9 +264,9 @@ echo "This are a exampl" | pylanguagetool --lang en-US
 
 ## [llm_grammar.py](https://github.com/scillidan/scripts/blob/main/lib/llm_grammar.py)
 
-> Local LLM grammar checker via llama.cpp server
+> LLM grammar checker via llama.cpp server or DeepSeek
 
-"由llama.cpp提供服务的本地LLM语法检查器"
+"基于llama.cpp本地服务或DeepSeek的语法检查脚本"
 
 使用前请阅读脚本内的注释。
 
